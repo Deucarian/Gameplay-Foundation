@@ -1,7 +1,7 @@
 {
   "name": "com.deucarian.gameplay-foundation",
   "version": "0.2.0",
-  "displayName": "Deucarian Gameplay Foundation",
+  "displayName": "KernKit Gameplay Foundation",
   "description": "Pure C# gameplay identifiers, deterministic random, clocks, ticks, tags, stats, modifiers, and generic timing primitives.",
   "unity": "2021.3",
   "author": {
