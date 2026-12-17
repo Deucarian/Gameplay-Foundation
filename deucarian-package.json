@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.gameplay-foundation",
-  "displayName": "Deucarian Gameplay Foundation",
+  "displayName": "KernKit Gameplay Foundation",
   "samplePolicy": "compiled-example",
   "ownedCapabilities": [],
   "runtimeAssemblies": [
